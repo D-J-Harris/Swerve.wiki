@@ -26,6 +26,7 @@ Service layer for login flow.
 ​
 # Weekly Milestone
 ## Week 4 - Device Pairing Operational
+- Create Firebase login flow
 - User impacted accelerometer data working as hoped
 - Data captured and graphed, ensure an overlap of clasped device motion looks similar
 - Clean data potentially using pass filters, normalisation, quantisation
@@ -35,7 +36,6 @@ Service layer for login flow.
 ​
 ## Week 5 - P2P payment processing API
 - Decide on best API to implement that will achieve goal, no fees, safe API history
-- Create Firebase login flow
 - Simple framework for app from above controller considerations
 - Implement API between two devices (the key paired ones in final build)
 
